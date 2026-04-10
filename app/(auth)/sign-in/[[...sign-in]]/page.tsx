@@ -1,5 +1,5 @@
-
 'use client'
+export const dynamic = 'force-dynamic'
 
 import * as Clerk from '@clerk/elements/common'
 import * as SignIn from '@clerk/elements/sign-in'
@@ -7,7 +7,7 @@ import * as SignIn from '@clerk/elements/sign-in'
 export default function SignInPage() {
     return (
         <div className="min-h-screen grid w-full items-center bg-zinc-100 px-4 font-mono text-sm">
-            <SignIn.Root>
+            <SignIn.Root routing="hash">
                 <SignIn.Step
                     name="start"
                     className="mx-auto w-full sm:w-96 space-y-6 bg-white px-4 py-8 border-4 border-black shadow-[8px_8px_0_0_#000]"

@@ -1,13 +1,12 @@
-
 'use client'
-
+export const dynamic = 'force-dynamic'
 import * as Clerk from '@clerk/elements/common'
 import * as SignUp from '@clerk/elements/sign-up'
 
 export default function SignUpPage() {
     return (
         <div className="min-h-screen grid w-full items-center bg-zinc-900 px-4 font-mono text-sm text-white">
-            <SignUp.Root>
+         <SignUp.Root routing="hash">
                 <SignUp.Step
                     name="start"
                     className="mx-auto w-full sm:w-96 space-y-6 bg-zinc-800 px-4 py-8 border-4 border-black shadow-[8px_8px_0_0_#000]"
